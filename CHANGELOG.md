@@ -3,6 +3,19 @@
 All notable changes to NetSweep will be documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [1.0.16] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v1.0.15, each with green checks:
+
+- chore(ci): Bump the actions group across 1 directory with 5 updates (#64)
+- ci(dependabot): monatlich und gruppiert (#68)
+- chore(ci): Bump the actions group with 4 updates (#69)
+- chore(deps): Bump the nuget group with 4 updates (#70)
+
+---
+
 ## [1.0.15] - 2026-10-12
 
 ### Changed
